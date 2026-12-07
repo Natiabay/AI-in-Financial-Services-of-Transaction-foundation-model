@@ -170,4 +170,4 @@ Seeds are fixed at 42 throughout (Python, NumPy, PyTorch, LightGBM and Optuna), 
 
 ## Use of AI tools
 
-I used Claude (Anthropic) to help write and debug the code. I ran every notebook myself in Colab, checked the outputs, and made the decisions about the design and how to interpret the results. <!-- edit this to describe your own use accurately -->
+I used Ai to assist me in the experiment. I ran every notebook myself in Colab, checked the outputs, and made the decisions about the design and how to interpret the results. 
